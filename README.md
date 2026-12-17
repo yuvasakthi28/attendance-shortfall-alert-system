@@ -3,7 +3,7 @@
 A Streamlit web application that analyzes student attendance records, calculates exact class shortfalls required to reach the **75% attendance threshold** using Python/Pandas, and drafts supportive alert messages for students, parents, and Heads of Department (HODs) via the **Groq API**.
 
 ## 🌐 Live App URL
-* *(Add your Streamlit Cloud link here once deployed)*
+* https://attendance-shortfall-alert-system-hk3lfsjcepqxw7hiqhyd4x.streamlit.app/
 
 ## ✨ Key Features
 * **Deterministic Math Engine (Pandas):** Computes attendance percentages, exact additional classes needed (`ceil(3 * held - 4 * attended)`), and recovery status (`Safe`, `Recoverable`, or `Not recoverable`) without relying on LLM math.
