@@ -1,0 +1,4 @@
+Write a short, supportive alert to student {student_id} for {subject}.
+Current attendance: {attendance_%}%. Status: {status}.
+Exact additional classes needed to reach 75%: {classes_needed} out of {remaining_classes} remaining classes.
+Do not threaten. Quote these exact numbers.

@@ -1,0 +1,88 @@
+student_id,section,subject,classes_held,classes_attended,remaining_classes
+STU001,C,Data Structures,35,30,10
+STU002,A,Computer Science,35,12,5
+STU003,A,Data Structures,24,15,11
+STU004,C,Physics,35,22,6
+STU005,A,Data Structures,27,19,12
+STU006,A,Physics,21,15,6
+STU007,B,Mathematics,27,11,5
+STU008,C,Physics,33,13,7
+STU009,A,Mathematics,23,13,13
+STU010,C,Physics,30,12,9
+STU011,B,Computer Science,22,13,13
+STU012,A,Mathematics,34,31,5
+STU013,B,Physics,28,19,5
+STU014,A,Mathematics,21,18,13
+STU015,C,Physics,39,38,9
+STU016,A,Electronics,29,12,7
+STU017,B,Mathematics,40,25,6
+STU018,A,Physics,26,23,8
+STU019,C,Computer Science,36,12,13
+STU020,C,Data Structures,24,17,10
+STU021,A,Mathematics,35,10,12
+STU022,B,Computer Science,33,14,13
+STU023,C,Computer Science,40,12,13
+STU024,C,Mathematics,27,15,10
+STU025,A,Computer Science,32,12,8
+STU026,C,Electronics,29,15,9
+STU027,B,Computer Science,20,13,15
+STU028,A,Data Structures,25,21,14
+STU029,A,Mathematics,23,10,13
+STU030,A,Mathematics,32,27,15
+STU031,A,Physics,31,20,7
+STU032,A,Data Structures,21,16,11
+STU033,A,Mathematics,30,17,11
+STU034,A,Computer Science,38,12,9
+STU035,A,Electronics,29,11,13
+STU036,A,Physics,23,22,12
+STU037,C,Computer Science,38,16,7
+STU038,C,Electronics,22,20,9
+STU039,A,Electronics,33,10,10
+STU040,A,Data Structures,32,21,9
+STU041,B,Electronics,28,25,14
+STU042,A,Mathematics,36,15,5
+STU043,C,Data Structures,20,17,12
+STU044,B,Computer Science,38,28,14
+STU045,B,Mathematics,39,37,7
+STU046,C,Electronics,24,12,9
+STU047,C,Computer Science,39,19,7
+STU048,A,Physics,36,28,5
+STU049,A,Computer Science,36,31,10
+STU050,A,Computer Science,26,16,5
+STU051,A,Electronics,27,10,8
+STU052,A,Electronics,33,24,15
+STU053,C,Data Structures,40,35,10
+STU054,A,Computer Science,22,16,9
+STU055,B,Physics,28,10,12
+STU056,A,Physics,38,23,11
+STU057,C,Physics,34,14,6
+STU058,C,Mathematics,20,13,5
+STU059,C,Electronics,21,12,5
+STU060,B,Electronics,23,22,11
+STU061,A,Data Structures,32,29,11
+STU062,B,Mathematics,27,16,14
+STU063,A,Computer Science,21,15,8
+STU064,B,Mathematics,30,13,5
+STU065,A,Electronics,22,14,5
+STU066,A,Mathematics,34,30,5
+STU067,C,Computer Science,27,25,15
+STU068,C,Computer Science,39,13,14
+STU069,C,Electronics,35,30,8
+STU070,C,Computer Science,25,12,11
+STU071,A,Data Structures,26,10,15
+STU072,C,Physics,32,15,12
+STU073,A,Electronics,34,23,7
+STU074,A,Mathematics,25,14,7
+STU075,A,Mathematics,39,27,10
+STU076,B,Electronics,34,21,9
+STU077,B,Physics,26,20,7
+STU078,C,Computer Science,34,20,5
+STU079,C,Computer Science,27,21,8
+STU080,C,Mathematics,26,13,10
+STU081,A,Electronics,36,25,5
+STU082,A,Computer Science,36,12,12
+STU083,A,Data Structures,26,21,10
+STU084,A,Physics,23,22,9
+STU085,B,Electronics,24,15,10
+STU086,A,Mathematics,40,30,10
+STU087,B,Physics,0,0,20
